@@ -1,0 +1,5 @@
+shipping_mode,item_records,orders,late_items,canceled_items,eligible_items,late_rate_pct,cancellation_rate_pct,avg_actual_days,avg_scheduled_days,avg_delay_days,total_positive_delay_days,net_sales,late_associated_sales,late_volume_share_pct,delay_burden_share_pct,volume_priority_rank,delay_priority_rank
+Standard Class,107752,39324,41023.0,4599.0,103153,39.77,4.27,3.99,4.0,-0.01,61815.0,19792221.24,7516306.02,41.45,38.6,1,2
+Second Class,35216,12778,26987.0,1410.0,33806,79.83,4.0,3.99,2.0,1.99,67381.0,6416528.54,4918062.8,27.27,42.07,2,1
+First Class,27814,10079,26513.0,1301.0,26513,100.0,4.68,2.0,1.0,1.0,26513.0,5100451.07,4860949.75,26.79,16.55,3,3
+Same Day,9737,3571,4454.0,444.0,9293,47.93,4.56,0.48,0.0,0.48,4454.0,1745201.53,787236.73,4.5,2.78,4,4

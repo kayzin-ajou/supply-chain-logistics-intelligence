@@ -1,0 +1,21 @@
+market,shipping_mode,late_rate_pct
+USCA,Second Class,79.56486376575845
+Pacific Asia,Standard Class,40.02962336013542
+Pacific Asia,Same Day,45.3864168618267
+Africa,First Class,100.0
+LATAM,Second Class,79.06927774268267
+Africa,Standard Class,39.917086171157834
+Africa,Same Day,46.37223974763407
+Pacific Asia,First Class,100.0
+Africa,Second Class,80.10521281683405
+LATAM,Standard Class,39.54783308734738
+LATAM,Same Day,50.35601265822785
+USCA,First Class,100.0
+Europe,Second Class,80.21119324181626
+Europe,First Class,100.0
+Europe,Standard Class,39.75522262080608
+Europe,Same Day,48.818597560975604
+Pacific Asia,Second Class,80.38063609656406
+USCA,Standard Class,39.757625834882596
+USCA,Same Day,46.42857142857143
+LATAM,First Class,100.0

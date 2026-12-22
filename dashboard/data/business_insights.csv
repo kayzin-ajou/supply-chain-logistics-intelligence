@@ -1,0 +1,10 @@
+area,finding,recommendation,priority
+Financial Performance,"Recorded net sales reached $33,054,402.38, with a 12.00% margin.",Monitor sales growth and margin together.,High
+Delivery Performance,57.31% of non-canceled orders were late.,Investigate delivery scheduling and service-level compliance.,High
+First Class Audit,"All 9,602 eligible First Class orders were exactly one day late.",Audit scheduling rules and dataset generation before attributing delays to operations.,High
+Late Volume,Standard Class accounts for 41.45% of late item records.,Prioritize high-volume delay investigations.,High
+Delay Burden,Second Class accounts for 42.07% of positive item-delay days.,Investigate causes of extended delays.,High
+Product Concentration,8 products generate 84.73% of recorded sales.,Review supply continuity for Class A products.,High
+Recorded Losses,"$3,883,547.35 in negative recorded profit.",Review loss-making categories and transactions.,High
+Statistical Evidence,2 of 6 tests remained significant after Holm correction.,Prioritize effect sizes and avoid causal claims.,Medium
+Predictive Intelligence,Gradient Boosting achieved test ROC-AUC 0.7761. Preferred candidate: Gradient Boosting.,Validate on independent operational data before deployment.,Medium

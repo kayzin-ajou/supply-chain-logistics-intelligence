@@ -1,0 +1,27 @@
+{
+  "visualizations": 20,
+  "source_records": 180519,
+  "files": [
+    "01_monthly_net_sales.png",
+    "02_monthly_profit.png",
+    "03_monthly_orders.png",
+    "04_monthly_late_rate.png",
+    "05_market_sales.png",
+    "06_market_profit.png",
+    "07_country_sales.png",
+    "08_region_sales.png",
+    "09_category_sales.png",
+    "10_product_sales.png",
+    "11_product_profit.png",
+    "12_department_sales.png",
+    "13_customer_segment.png",
+    "14_shipping_late_rate.png",
+    "15_shipping_late_volume.png",
+    "16_delivery_status.png",
+    "17_shipping_days.png",
+    "18_shipping_delay_distribution.png",
+    "19_discount_profitability.png",
+    "20_market_shipping_heatmap.png"
+  ],
+  "validation": "passed"
+}

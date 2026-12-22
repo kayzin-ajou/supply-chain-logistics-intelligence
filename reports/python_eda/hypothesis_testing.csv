@@ -1,0 +1,7 @@
+test_id,business_question,method,statistic,p_value,effect_size,effect_metric,sample_size,adjusted_p_value,significant,decision,analysis_grain,population
+H1,Association between shipping mode and late delivery,Chi-square independence,14530.753296630977,0.0,0.4806501686099911,Cramer's V,62897,0.0,True,Reject H0,Order,Consistent non-canceled orders
+H2,Association between market and late delivery,Chi-square independence,3.1752939143341745,0.5289306219550841,0.007105211332744706,Cramer's V,62897,1.0,False,Fail to reject H0,Order,Consistent non-canceled orders
+H3,Profit margin differences across customer segments,Kruskal-Wallis,0.6690276188351305,0.7156859615533722,0.0,Epsilon squared,62897,1.0,False,Fail to reject H0,Order,Consistent non-canceled orders
+H4,Shipping delay differences across shipping modes,Kruskal-Wallis,14653.56279926687,0.0,0.23294425133587,Epsilon squared,62897,0.0,True,Reject H0,Order,Consistent non-canceled orders
+H5,Association between discount rate and profit margin,Spearman correlation,-0.00858961535595168,0.031223697525809495,-0.00858961535595168,Spearman rho,62897,0.12489479010323798,False,Fail to reject H0,Order,Consistent non-canceled orders
+H6,Order profit differences by late delivery status,Mann-Whitney U,481785509.0,0.34185266594216324,-0.004423951878167465,Rank-biserial correlation,62897,1.0,False,Fail to reject H0,Order,Consistent non-canceled orders

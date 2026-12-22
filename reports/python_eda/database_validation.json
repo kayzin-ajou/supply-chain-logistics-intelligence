@@ -1,0 +1,13 @@
+{
+  "table_counts": {
+    "dim_customer": 20652,
+    "dim_product": 118,
+    "dim_date": 1127,
+    "dim_geography": 3772,
+    "fact_order_items": 180519,
+    "v_supply_chain": 180519
+  },
+  "source_records": 180519,
+  "validation": "passed",
+  "financial_reconciliation": "passed"
+}

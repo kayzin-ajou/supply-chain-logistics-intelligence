@@ -1,0 +1,14 @@
+{
+  "total_tests": 6,
+  "significant_tests": 2,
+  "alpha": 0.05,
+  "correction": "Holm-Bonferroni",
+  "analysis_grain": "Order",
+  "source_orders": 65752,
+  "inconsistent_orders_excluded": 0,
+  "eligible_orders": 62897,
+  "order_level_late_rate_pct": 57.3127,
+  "delay_rule_label_mismatches": 0,
+  "causal_interpretation": false,
+  "validation": "passed"
+}

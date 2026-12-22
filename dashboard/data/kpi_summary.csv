@@ -1,0 +1,2 @@
+item_records,orders,customers,units,gross_sales,discounts,net_sales,recorded_profit,profit_margin_pct,avg_order_value,late_items,canceled_items,loss_items,eligible_items,late_rate_all_pct,late_rate_pct,cancellation_rate_pct,loss_rate_pct,avg_actual_shipping_days,avg_scheduled_shipping_days,avg_delay_days,products,markets,countries,categories,start_date,end_date
+180519,65752,20652,384079.0,36784735.01,3730378.4,33054402.38,3966902.97,12.0,502.71,98977.0,7754.0,33784.0,172765,54.83,57.29,4.3,18.71,3.5,2.93,0.57,118,5,164,50,2015-01-01,2018-01-31 23:38:00

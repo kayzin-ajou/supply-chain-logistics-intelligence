@@ -1,0 +1,13 @@
+{
+  "logistics_tables": 10,
+  "profitability_tables": 12,
+  "total_new_tables": 22,
+  "source_item_records": 180519,
+  "late_items": 98977,
+  "loss_items": 33784,
+  "recorded_loss_amount": 3883547.35,
+  "positive_profit_amount": 7850450.32,
+  "top_late_volume_mode": "Standard Class",
+  "top_delay_burden_mode": "Second Class",
+  "reconciliation": "passed"
+}

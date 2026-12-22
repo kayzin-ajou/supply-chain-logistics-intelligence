@@ -1,0 +1,47 @@
+# Raw and processed data
+data/raw/
+data/processed/
+database/
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# macOS and IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.part
+~$*
+
+# Local data and environment
+.venv/
+data/raw/
+data/processed/
+database/*.duckdb
+database/*.duckdb.wal
+database/temp/
+*.parquet
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+.streamlit/secrets.toml
+*.log

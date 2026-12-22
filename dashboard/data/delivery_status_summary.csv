@@ -1,0 +1,5 @@
+delivery_performance,item_records,orders,customers,units,gross_sales,discounts,net_sales,recorded_profit,profit_margin_pct,avg_order_value,late_items,canceled_items,loss_items,eligible_items,late_rate_all_pct,late_rate_pct,cancellation_rate_pct,loss_rate_pct,avg_actual_shipping_days,avg_scheduled_shipping_days,avg_delay_days
+Late,98977,36048,16018,210569.0,20126395.27,2043865.36,18082555.3,2140051.68,11.83,501.62,98977.0,0.0,18553.0,98977,100.0,100.0,0.0,18.74,4.09,2.47,1.62
+Early,41592,15127,10096,88737.0,8518007.89,861679.42,7656338.75,935225.28,12.22,506.14,0.0,0.0,7772.0,41592,0.0,0.0,0.0,18.69,2.5,4.0,-1.5
+On Time,32196,11722,8412,68285.0,6570026.5,664263.54,5905771.03,731143.67,12.38,503.82,0.0,0.0,5970.0,32196,0.0,0.0,0.0,18.54,2.98,2.98,0.0
+Canceled,7754,2855,2633,16488.0,1570305.36,160570.08,1409737.3,160482.34,11.38,493.78,0.0,7754.0,1489.0,0,0.0,,100.0,19.2,,,

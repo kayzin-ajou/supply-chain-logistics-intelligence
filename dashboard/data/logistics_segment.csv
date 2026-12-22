@@ -1,0 +1,4 @@
+customer_segment,item_records,orders,late_items,canceled_items,eligible_items,late_rate_pct,cancellation_rate_pct,avg_actual_days,avg_scheduled_days,avg_delay_days,total_positive_delay_days,net_sales,late_associated_sales
+Consumer,93504,34119,51248.0,4084.0,89420,57.31,4.37,3.5,2.93,0.57,82683.0,17164278.37,9396125.67
+Corporate,54789,19856,29982.0,2261.0,52528,57.08,4.13,3.49,2.93,0.56,48629.0,10030649.9,5473165.51
+Home Office,32226,11777,17747.0,1409.0,30817,57.59,4.37,3.51,2.93,0.58,28851.0,5859474.11,3213264.12

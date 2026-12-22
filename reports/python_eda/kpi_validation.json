@@ -1,0 +1,7 @@
+{
+  "analytics_tables": 12,
+  "csv_exports": 12,
+  "source_records": 180519,
+  "reconciliation": "passed",
+  "validation": "passed"
+}

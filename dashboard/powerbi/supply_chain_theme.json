@@ -1,0 +1,19 @@
+{
+  "name": "Supply Chain Intelligence",
+  "dataColors": [
+    "#0D9488",
+    "#24313A",
+    "#14B8A6",
+    "#64748B",
+    "#DC2626",
+    "#D97706",
+    "#94A3B8",
+    "#CBD5E1"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#24313A",
+  "tableAccent": "#0D9488",
+  "good": "#0D9488",
+  "neutral": "#D97706",
+  "bad": "#DC2626"
+}
